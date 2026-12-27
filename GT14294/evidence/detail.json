@@ -1,0 +1,9099 @@
+{
+  "build": "a37564c4df7a",
+  "source_sha256": "a348bf55e459d07177bcb73753d495b405dae3b8835eb5ecd9948b4fde8ada88",
+  "parts": {
+    "TractionRing": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Rubber"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "Ballast": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UnderPlate": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "DeepBlue"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "PlateBondRing": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Rubber"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "TractionBondRing": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Rubber"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "BaseSkirt": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "DeepBlue"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "BaseReveal": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "BaseCowl": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "InkBlue"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DeckSupport": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "Deck": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "InkBlue"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DeckSeam": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "DeepBlue"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": []
+    },
+    "TurntableBed": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Recess"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "TurntableLower": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "TurntableBand": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "TurntableTop": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "DeepBlue"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "TurntableScribe": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "BlueEdge"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": []
+    },
+    "ShoulderFoot": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "InkBlue"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderFootTrim": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderYoke": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "InkBlue"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "YokeFlute0": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "BlueEdge"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "YokeStud0": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "YokeFlute1": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "BlueEdge"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "YokeStud1": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialSocket": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "Recess"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialBezel": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DimmerBody": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip0": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip1": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip2": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip3": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip4": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip5": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip6": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip7": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip8": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip9": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip10": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip11": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip12": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip13": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip14": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip15": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip16": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip17": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip18": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip19": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip20": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip21": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip22": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip23": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip24": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip25": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip26": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip27": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip28": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip29": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip30": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip31": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip32": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip33": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip34": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialGrip35": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialFace": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "InkBlue"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialFaceRing": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": []
+    },
+    "DialIndex": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "WarmEdge"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialTick0": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialTick1": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialTick2": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialTick3": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialTick4": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialTick5": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialTick6": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialTick7": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "DialTick8": {
+      "type": "MESH",
+      "parent": "DialAxis",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "PowerDotSocket": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "PowerDot": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Indicator"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "InputGrommet": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Rubber"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "InputSeat": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Recess"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "InputWell": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Recess"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "InputContact": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": []
+    },
+    "InputCenter": {
+      "type": "MESH",
+      "parent": "ROOT",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderPin": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderEnd0Washer": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderEnd0Cap": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderEnd0Face": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderEnd0TurnedLine": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": []
+    },
+    "ShoulderEnd0Boss": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderEnd0HexFloor": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Recess"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderEnd0BossRing": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": []
+    },
+    "ShoulderEnd1Washer": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderEnd1Cap": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderEnd1Face": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderEnd1TurnedLine": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": []
+    },
+    "ShoulderEnd1Boss": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderEnd1HexFloor": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Recess"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderEnd1BossRing": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": []
+    },
+    "ShoulderSleeve": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderThrust0": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderThrust1": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Base"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerLeaf0": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "InkBlue"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerLeaf1": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "InkBlue"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge0": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge0Collar0": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge0Button0": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "BlueEdge"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge0Stud0": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge0Collar1": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge0Button1": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "BlueEdge"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge0Stud1": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge1": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge1Collar0": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge1Button0": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "BlueEdge"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge1Stud0": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge1Collar1": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge1Button1": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "BlueEdge"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge1Stud1": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderLeafBush0": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShoulderLeafBush1": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "LowerArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge0WirePost": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge0WireClip": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge0ClipEdge": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": []
+    },
+    "LowerBridge1WirePost": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge1WireClip": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerBridge1ClipEdge": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": []
+    },
+    "UpperBridge0WirePost": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge0WireClip": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge0ClipEdge": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": []
+    },
+    "UpperBridge1WirePost": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge1WireClip": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge1ClipEdge": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": []
+    },
+    "CableSocket": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "CableBoot": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "Rubber"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "BootRib0": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "CableJacket"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": []
+    },
+    "BootRib1": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "CableJacket"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": []
+    },
+    "BootRib2": {
+      "type": "MESH",
+      "parent": "Turntable",
+      "material": [
+        "CableJacket"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": []
+    },
+    "HeadCableGland": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "Rubber"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "HeadCableRing": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "HeadBootRib0": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "CableJacket"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "HeadBootRib1": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "CableJacket"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "HeadBootRib2": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "CableJacket"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "HeadCableSaddle": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "Rubber"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "HeadCableSleeve": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "Rubber"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "FlexCord": {
+      "type": "CURVE",
+      "parent": null,
+      "material": [
+        "CableJacket"
+      ],
+      "collections": [
+        "Cable"
+      ],
+      "modifiers": [
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK",
+        "HOOK"
+      ]
+    },
+    "UpperLeaf0": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "InkBlue"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperLeaf1": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "InkBlue"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge0": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge0Collar0": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge0Button0": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "BlueEdge"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge0Stud0": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge0Collar1": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge0Button1": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "BlueEdge"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge0Stud1": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge1": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge1Collar0": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge1Button0": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "BlueEdge"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge1Stud0": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge1Collar1": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge1Button1": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "BlueEdge"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperBridge1Stud1": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristLeafBush0": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristLeafBush1": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "UpperArm"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowPin": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowEnd0Washer": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowEnd0Cap": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowEnd0Face": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowEnd0TurnedLine": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": []
+    },
+    "ElbowEnd0Boss": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowEnd0HexFloor": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Recess"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowEnd0BossRing": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": []
+    },
+    "ElbowEnd1Washer": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowEnd1Cap": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowEnd1Face": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowEnd1TurnedLine": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": []
+    },
+    "ElbowEnd1Boss": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowEnd1HexFloor": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Recess"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowEnd1BossRing": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": []
+    },
+    "ElbowCenterSpacer": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerElbowBush0": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperElbowBush0": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowThrust0": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowSpacer0": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "LowerElbowBush1": {
+      "type": "MESH",
+      "parent": "Shoulder",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "UpperElbowBush1": {
+      "type": "MESH",
+      "parent": "ElbowPivot",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowThrust1": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ElbowSpacer1": {
+      "type": "MESH",
+      "parent": "ElbowStation",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Elbow"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristPin": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristEnd0Washer": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristEnd0Cap": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristEnd0Face": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristEnd0TurnedLine": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": []
+    },
+    "WristEnd0Boss": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristEnd0HexFloor": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Recess"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristEnd0BossRing": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": []
+    },
+    "WristEnd1Washer": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristEnd1Cap": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristEnd1Face": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristEnd1TurnedLine": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Machined"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": []
+    },
+    "WristEnd1Boss": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristEnd1HexFloor": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Recess"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristEnd1BossRing": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": []
+    },
+    "WristSleeve": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristThrust0": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "WristThrust1": {
+      "type": "MESH",
+      "parent": "Wrist",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "HeadTongue": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "InkBlue"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "NeckShoulderSeat": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "NeckBarrel": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "DeepBlue"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BOOLEAN"
+      ]
+    },
+    "NeckBandSeat": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "Rubber"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "NeckBand": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "NeckSeamSeat": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "Rubber"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "NeckSeam": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ShadeShell": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "InkBlue"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "NeckSaddle": {
+      "type": "MESH",
+      "parent": "HeadFrame",
+      "material": [
+        "DeepBlue"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "RolledRim": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "DeepBlue"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN"
+      ]
+    },
+    "RimHighlight": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Bronze"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": []
+    },
+    "ShadeShoulderSeam": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "BlueEdge"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "CrownSeat": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "VentCrown": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "DeepBlue"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "CrownTrim": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": []
+    },
+    "CrownFastener0": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "CrownFastener1": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "CrownFastener2": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "CrownFastener3": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "VentBaffle": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Recess"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "CoolingFin": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "ARRAY",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "HeatSpreader": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Gunmetal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "EmitterCarrier": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Ivory"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "EmitterBoard": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "LightBoard"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "Reflector": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Ivory"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "SOLIDIFY",
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "ReflectorSeat": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Rubber"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "OpticBezel": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Ivory"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "OpticTrim": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "WarmEdge"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": []
+    },
+    "OpticSeal": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Rubber"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": []
+    },
+    "Diffuser": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "Opal"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "BezelScrew0": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "BezelScrew1": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    "BezelScrew2": {
+      "type": "MESH",
+      "parent": "ShadeAxis",
+      "material": [
+        "SatinSteel"
+      ],
+      "collections": [
+        "Head"
+      ],
+      "modifiers": [
+        "BOOLEAN",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    }
+  },
+  "poses": {
+    "default": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            -2.014985539533498e-10,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 641,
+          "min_sample_radius_mm": 5.91893,
+          "station": 591,
+          "arc_mm": 631.42682,
+          "station_world_mm": [
+            128.22044,
+            -25.0,
+            361.57059
+          ],
+          "adjacent_steps_mm": [
+            0.112117,
+            0.116338
+          ],
+          "max_section_mm": 2.00002,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 731.8855,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1192,
+            "min_sample_radius_mm": 5.44002,
+            "station": 1184,
+            "arc_mm": 631.54958,
+            "station_world_mm": [
+              128.336,
+              -25.0,
+              361.55771
+            ],
+            "adjacent_steps_mm": [
+              0.058748,
+              0.059986
+            ],
+            "max_section_mm": 2.00002,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 731.8943
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {
+        "1": [
+          -6.73096,
+          4.08615,
+          -13.06927,
+          7.565
+        ],
+        "2": [
+          -22.00625,
+          6.85291,
+          -37.11213,
+          7.43226
+        ]
+      }
+    },
+    "extended": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            -2.014985539533498e-10,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 622,
+          "min_sample_radius_mm": 5.88454,
+          "station": 591,
+          "arc_mm": 625.09012,
+          "station_world_mm": [
+            408.37582,
+            -25.0,
+            330.91306
+          ],
+          "adjacent_steps_mm": [
+            0.112107,
+            0.116352
+          ],
+          "max_section_mm": 2.00002,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 729.1951,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1126,
+            "min_sample_radius_mm": 5.81606,
+            "station": 1181,
+            "arc_mm": 625.04449,
+            "station_world_mm": [
+              408.31946,
+              -25.0,
+              330.9104
+            ],
+            "adjacent_steps_mm": [
+              0.055615,
+              0.056524
+            ],
+            "max_section_mm": 2.00002,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 729.2087
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "folded": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            -3.000382520212952e-08,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 650,
+          "min_sample_radius_mm": 5.87362,
+          "station": 591,
+          "arc_mm": 644.68638,
+          "station_world_mm": [
+            72.05121,
+            -25.0,
+            269.34061
+          ],
+          "adjacent_steps_mm": [
+            0.112131,
+            0.116329
+          ],
+          "max_section_mm": 2.00001,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 735.5701,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1183,
+            "min_sample_radius_mm": 5.64666,
+            "station": 1187,
+            "arc_mm": 644.99448,
+            "station_world_mm": [
+              72.30994,
+              -25.0,
+              269.18805
+            ],
+            "adjacent_steps_mm": [
+              0.062756,
+              0.064227
+            ],
+            "max_section_mm": 2.00002,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 735.5789
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {
+        "4": [
+          -1.09311,
+          2.01983,
+          -1.91341,
+          3.04785
+        ]
+      }
+    },
+    "follow": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            0.17364813387393951,
+            0.0,
+            -0.9848077297210693
+          ],
+          "degrees_down": 9.999987756261874,
+          "error_deg": 1.2243738126471726e-05,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 655,
+          "min_sample_radius_mm": 5.96181,
+          "station": 591,
+          "arc_mm": 620.35861,
+          "station_world_mm": [
+            305.70432,
+            -25.0,
+            425.8121
+          ],
+          "adjacent_steps_mm": [
+            0.11213,
+            0.116334
+          ],
+          "max_section_mm": 2.00002,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 724.4636,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1185,
+            "min_sample_radius_mm": 5.71745,
+            "station": 1181,
+            "arc_mm": 620.31017,
+            "station_world_mm": [
+              305.64917,
+              -25.0,
+              425.79953
+            ],
+            "adjacent_steps_mm": [
+              0.055614,
+              0.056517
+            ],
+            "max_section_mm": 2.00002,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 724.4746
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "highW0": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            0.4226180613040924,
+            0.0,
+            -0.9063078761100769
+          ],
+          "degrees_down": 24.9999881736749,
+          "error_deg": 1.1826325099661972e-05,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 652,
+          "min_sample_radius_mm": 5.92206,
+          "station": 591,
+          "arc_mm": 612.70634,
+          "station_world_mm": [
+            210.9614,
+            -25.0,
+            493.83252
+          ],
+          "adjacent_steps_mm": [
+            0.112105,
+            0.116341
+          ],
+          "max_section_mm": 2.00003,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 716.8113,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1156,
+            "min_sample_radius_mm": 5.75558,
+            "station": 1182,
+            "arc_mm": 612.71286,
+            "station_world_mm": [
+              210.96136,
+              -25.0,
+              493.83243
+            ],
+            "adjacent_steps_mm": [
+              0.056528,
+              0.057608
+            ],
+            "max_section_mm": 2.00003,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 716.8207
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "highW10": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            0.25881877541542053,
+            0.0,
+            -0.965925931930542
+          ],
+          "degrees_down": 14.999990172129273,
+          "error_deg": 9.827870727008303e-06,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 656,
+          "min_sample_radius_mm": 5.92206,
+          "station": 591,
+          "arc_mm": 612.70634,
+          "station_world_mm": [
+            210.9614,
+            -25.0,
+            493.83252
+          ],
+          "adjacent_steps_mm": [
+            0.112105,
+            0.116341
+          ],
+          "max_section_mm": 2.00003,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 720.3001,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1160,
+            "min_sample_radius_mm": 5.75558,
+            "station": 1182,
+            "arc_mm": 612.71286,
+            "station_world_mm": [
+              210.96136,
+              -25.0,
+              493.83243
+            ],
+            "adjacent_steps_mm": [
+              0.056528,
+              0.057608
+            ],
+            "max_section_mm": 2.00003,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 720.3103
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "highW25": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            -2.386201174431335e-07,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 622,
+          "min_sample_radius_mm": 5.92206,
+          "station": 591,
+          "arc_mm": 612.70634,
+          "station_world_mm": [
+            210.9614,
+            -25.0,
+            493.83252
+          ],
+          "adjacent_steps_mm": [
+            0.112105,
+            0.116341
+          ],
+          "max_section_mm": 2.00003,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 725.1818,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1149,
+            "min_sample_radius_mm": 5.75558,
+            "station": 1182,
+            "arc_mm": 612.71286,
+            "station_world_mm": [
+              210.96136,
+              -25.0,
+              493.83243
+            ],
+            "adjacent_steps_mm": [
+              0.056528,
+              0.057608
+            ],
+            "max_section_mm": 2.00003,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 725.193
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "highW45": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            -0.34202033281326294,
+            0.0,
+            -0.9396925568580627
+          ],
+          "degrees_down": 20.00001137101689,
+          "error_deg": 1.1371016888972463e-05,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 628,
+          "min_sample_radius_mm": 5.67521,
+          "station": 634,
+          "arc_mm": 664.42641,
+          "station_world_mm": [
+            253.22092,
+            -25.0,
+            520.64417
+          ],
+          "adjacent_steps_mm": [
+            0.485349,
+            0.473917
+          ],
+          "max_section_mm": 2.00003,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 730.895,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1153,
+            "min_sample_radius_mm": 5.60158,
+            "station": 1267,
+            "arc_mm": 664.19784,
+            "station_world_mm": [
+              252.99138,
+              -25.0,
+              520.71741
+            ],
+            "adjacent_steps_mm": [
+              0.244495,
+              0.24098
+            ],
+            "max_section_mm": 2.00003,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 730.9083
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "highW55": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            -0.3420203924179077,
+            0.0,
+            -0.939692497253418
+          ],
+          "degrees_down": 20.00001990875335,
+          "error_deg": 1.990875335167175e-05,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 626,
+          "min_sample_radius_mm": 5.67521,
+          "station": 634,
+          "arc_mm": 664.42641,
+          "station_world_mm": [
+            253.22092,
+            -25.0,
+            520.64417
+          ],
+          "adjacent_steps_mm": [
+            0.485349,
+            0.473917
+          ],
+          "max_section_mm": 2.00003,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 730.895,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1155,
+            "min_sample_radius_mm": 5.60158,
+            "station": 1267,
+            "arc_mm": 664.19784,
+            "station_world_mm": [
+              252.99138,
+              -25.0,
+              520.71741
+            ],
+            "adjacent_steps_mm": [
+              0.244495,
+              0.24098
+            ],
+            "max_section_mm": 2.00003,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 730.9083
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "inside": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            0.34202009439468384,
+            0.0,
+            -0.9396926164627075
+          ],
+          "degrees_down": 20.000001125733135,
+          "error_deg": 1.1257331351544053e-06,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 648,
+          "min_sample_radius_mm": 5.91893,
+          "station": 591,
+          "arc_mm": 631.42682,
+          "station_world_mm": [
+            128.22044,
+            -25.0,
+            361.57059
+          ],
+          "adjacent_steps_mm": [
+            0.112117,
+            0.116338
+          ],
+          "max_section_mm": 2.00002,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 724.2539,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1189,
+            "min_sample_radius_mm": 5.44002,
+            "station": 1184,
+            "arc_mm": 631.54958,
+            "station_world_mm": [
+              128.336,
+              -25.0,
+              361.55771
+            ],
+            "adjacent_steps_mm": [
+              0.058748,
+              0.059986
+            ],
+            "max_section_mm": 2.00002,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 724.2616
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {
+        "3": [
+          -3.2508,
+          18.43561,
+          -25.61004,
+          3.93675
+        ]
+      }
+    },
+    "lowW15": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            -0.3420198857784271,
+            0.0,
+            -0.9396926760673523
+          ],
+          "degrees_down": 19.999980635165624,
+          "error_deg": 1.9364834376034423e-05,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 664,
+          "min_sample_radius_mm": 5.83309,
+          "station": 591,
+          "arc_mm": 643.52192,
+          "station_world_mm": [
+            375.39642,
+            -25.0,
+            210.37634
+          ],
+          "adjacent_steps_mm": [
+            0.112097,
+            0.116349
+          ],
+          "max_section_mm": 2.00002,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 742.1079,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1176,
+            "min_sample_radius_mm": 5.69426,
+            "station": 1181,
+            "arc_mm": 643.47675,
+            "station_world_mm": [
+              375.3486,
+              -25.0,
+              210.40642
+            ],
+            "adjacent_steps_mm": [
+              0.055573,
+              0.056525
+            ],
+            "max_section_mm": 2.00002,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 742.1212
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "lowW25": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            -0.1736479550600052,
+            0.0,
+            -0.9848077297210693
+          ],
+          "degrees_down": 9.999987756261874,
+          "error_deg": 1.2243738126471726e-05,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 664,
+          "min_sample_radius_mm": 5.83309,
+          "station": 591,
+          "arc_mm": 643.52192,
+          "station_world_mm": [
+            375.39642,
+            -25.0,
+            210.37634
+          ],
+          "adjacent_steps_mm": [
+            0.112097,
+            0.116349
+          ],
+          "max_section_mm": 2.00002,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 738.2861,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1175,
+            "min_sample_radius_mm": 5.69426,
+            "station": 1181,
+            "arc_mm": 643.47675,
+            "station_world_mm": [
+              375.3486,
+              -25.0,
+              210.40642
+            ],
+            "adjacent_steps_mm": [
+              0.055573,
+              0.056525
+            ],
+            "max_section_mm": 2.00002,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 738.2988
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "lowW35": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            2.0841478942656977e-07,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 663,
+          "min_sample_radius_mm": 5.83309,
+          "station": 591,
+          "arc_mm": 643.52192,
+          "station_world_mm": [
+            375.39642,
+            -25.0,
+            210.37634
+          ],
+          "adjacent_steps_mm": [
+            0.112097,
+            0.116349
+          ],
+          "max_section_mm": 2.00002,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 734.4057,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1175,
+            "min_sample_radius_mm": 5.69426,
+            "station": 1181,
+            "arc_mm": 643.47675,
+            "station_world_mm": [
+              375.3486,
+              -25.0,
+              210.40642
+            ],
+            "adjacent_steps_mm": [
+              0.055573,
+              0.056525
+            ],
+            "max_section_mm": 2.00002,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 734.4181
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "lowW55": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            0.34202027320861816,
+            0.0,
+            -0.939692497253418
+          ],
+          "degrees_down": 20.00001137101689,
+          "error_deg": 1.1371016888972463e-05,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 666,
+          "min_sample_radius_mm": 5.83309,
+          "station": 591,
+          "arc_mm": 643.52192,
+          "station_world_mm": [
+            375.39642,
+            -25.0,
+            210.37634
+          ],
+          "adjacent_steps_mm": [
+            0.112097,
+            0.116349
+          ],
+          "max_section_mm": 2.00002,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 726.9922,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1175,
+            "min_sample_radius_mm": 5.69426,
+            "station": 1181,
+            "arc_mm": 643.47675,
+            "station_world_mm": [
+              375.3486,
+              -25.0,
+              210.40642
+            ],
+            "adjacent_steps_mm": [
+              0.055573,
+              0.056525
+            ],
+            "max_section_mm": 2.00002,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 727.0045
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "lowerStop": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            -0.3420198857784271,
+            0.0,
+            -0.9396927356719971
+          ],
+          "degrees_down": 19.999980635165624,
+          "error_deg": 1.9364834376034423e-05,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 664,
+          "min_sample_radius_mm": 5.83309,
+          "station": 591,
+          "arc_mm": 643.52192,
+          "station_world_mm": [
+            375.39642,
+            -25.0,
+            210.37634
+          ],
+          "adjacent_steps_mm": [
+            0.112097,
+            0.116349
+          ],
+          "max_section_mm": 2.00002,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 742.1079,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1176,
+            "min_sample_radius_mm": 5.69426,
+            "station": 1181,
+            "arc_mm": 643.47675,
+            "station_world_mm": [
+              375.3486,
+              -25.0,
+              210.40642
+            ],
+            "adjacent_steps_mm": [
+              0.055573,
+              0.056525
+            ],
+            "max_section_mm": 2.00002,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 742.1212
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "task": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            -2.014985539533498e-10,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 604,
+          "min_sample_radius_mm": 5.90328,
+          "station": 592,
+          "arc_mm": 625.52377,
+          "station_world_mm": [
+            357.75278,
+            -25.0,
+            367.78455
+          ],
+          "adjacent_steps_mm": [
+            0.11635,
+            0.121299
+          ],
+          "max_section_mm": 2.00002,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 729.5124,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1122,
+            "min_sample_radius_mm": 5.49399,
+            "station": 1184,
+            "arc_mm": 625.53307,
+            "station_world_mm": [
+              357.75284,
+              -25.0,
+              367.78464
+            ],
+            "adjacent_steps_mm": [
+              0.058728,
+              0.059999
+            ],
+            "max_section_mm": 2.00002,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 729.5244
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "turned": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            1.1273148636803398e-08,
+            9.873668105342404e-09,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 653,
+          "min_sample_radius_mm": 5.84246,
+          "station": 591,
+          "arc_mm": 631.42675,
+          "station_world_mm": [
+            123.54214,
+            42.45957,
+            361.57053
+          ],
+          "adjacent_steps_mm": [
+            0.112119,
+            0.116327
+          ],
+          "max_section_mm": 2.00002,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 731.8854,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1182,
+            "min_sample_radius_mm": 5.44036,
+            "station": 1184,
+            "arc_mm": 631.54958,
+            "station_world_mm": [
+              123.64227,
+              42.51736,
+              361.55765
+            ],
+            "adjacent_steps_mm": [
+              0.058744,
+              0.05998
+            ],
+            "max_section_mm": 2.00002,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 731.8942
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    },
+    "upperStop": {
+      "lowest_mm": 0.0,
+      "support": "TractionRing",
+      "planes": {
+        "Ballast": {
+          "found": true,
+          "face": 2674,
+          "area_mm2": 169.978361,
+          "normal": [
+            -1.9690394310600823e-06,
+            0.0,
+            -1.0
+          ],
+          "degrees_down": 0.0,
+          "error_deg": 0.0,
+          "tolerance_deg": 0.1
+        },
+        "Diffuser": {
+          "found": true,
+          "face": 3358,
+          "area_mm2": 13258.857653,
+          "normal": [
+            0.42261794209480286,
+            0.0,
+            -0.9063079357147217
+          ],
+          "degrees_down": 24.999979635938438,
+          "error_deg": 2.0364061562361258e-05,
+          "tolerance_deg": 1
+        }
+      },
+      "curves": {
+        "FlexCord": {
+          "available": true,
+          "sections": 865,
+          "samples": 648,
+          "min_sample_radius_mm": 5.92206,
+          "station": 591,
+          "arc_mm": 612.70634,
+          "station_world_mm": [
+            210.9614,
+            -25.0,
+            493.83252
+          ],
+          "adjacent_steps_mm": [
+            0.112105,
+            0.116341
+          ],
+          "max_section_mm": 2.00003,
+          "self_intersections": 0,
+          "triangle_examples": [],
+          "side_triangles": 24192,
+          "mm_length": 716.8112,
+          "refined": {
+            "available": true,
+            "sections": 1729,
+            "samples": 1157,
+            "min_sample_radius_mm": 5.75558,
+            "station": 1182,
+            "arc_mm": 612.71286,
+            "station_world_mm": [
+              210.96136,
+              -25.0,
+              493.83243
+            ],
+            "adjacent_steps_mm": [
+              0.056528,
+              0.057608
+            ],
+            "max_section_mm": 2.00003,
+            "self_intersections": 0,
+            "triangle_examples": [],
+            "side_triangles": 48384,
+            "mm_length": 716.8207
+          }
+        }
+      },
+      "below_ground": {},
+      "framing": {}
+    }
+  },
+  "macros": [
+    {
+      "part": "VentCrown",
+      "cutter": "VentSlot",
+      "pose": "default",
+      "count": 12,
+      "per_opening": [
+        {
+          "index": 1,
+          "axial_clear": 5,
+          "wall_hits": 12,
+          "mid_wall_distances_mm": [
+            20.5,
+            20.49999,
+            1.5,
+            1.5
+          ],
+          "through_sample": true
+        },
+        {
+          "index": 2,
+          "axial_clear": 5,
+          "wall_hits": 12,
+          "mid_wall_distances_mm": [
+            20.5,
+            20.49999,
+            1.5,
+            1.5
+          ],
+          "through_sample": true
+        },
+        {
+          "index": 3,
+          "axial_clear": 5,
+          "wall_hits": 12,
+          "mid_wall_distances_mm": [
+            20.5,
+            20.49999,
+            1.5,
+            1.5
+          ],
+          "through_sample": true
+        },
+        {
+          "index": 4,
+          "axial_clear": 5,
+          "wall_hits": 12,
+          "mid_wall_distances_mm": [
+            20.5,
+            20.49999,
+            1.5,
+            1.5
+          ],
+          "through_sample": true
+        },
+        {
+          "index": 5,
+          "axial_clear": 5,
+          "wall_hits": 12,
+          "mid_wall_distances_mm": [
+            20.5,
+            20.49999,
+            1.5,
+            1.5
+          ],
+          "through_sample": true
+        },
+        {
+          "index": 6,
+          "axial_clear": 5,
+          "wall_hits": 12,
+          "mid_wall_distances_mm": [
+            20.5,
+            20.49999,
+            1.5,
+            1.5
+          ],
+          "through_sample": true
+        },
+        {
+          "index": 7,
+          "axial_clear": 5,
+          "wall_hits": 12,
+          "mid_wall_distances_mm": [
+            20.5,
+            20.49999,
+            1.5,
+            1.5
+          ],
+          "through_sample": true
+        },
+        {
+          "index": 8,
+          "axial_clear": 5,
+          "wall_hits": 12,
+          "mid_wall_distances_mm": [
+            20.5,
+            20.49999,
+            1.5,
+            1.5
+          ],
+          "through_sample": true
+        },
+        {
+          "index": 9,
+          "axial_clear": 5,
+          "wall_hits": 12,
+          "mid_wall_distances_mm": [
+            20.5,
+            20.49999,
+            1.5,
+            1.5
+          ],
+          "through_sample": true
+        },
+        {
+          "index": 10,
+          "axial_clear": 5,
+          "wall_hits": 12,
+          "mid_wall_distances_mm": [
+            20.5,
+            20.49999,
+            1.5,
+            1.5
+          ],
+          "through_sample": true
+        },
+        {
+          "index": 11,
+          "axial_clear": 5,
+          "wall_hits": 12,
+          "mid_wall_distances_mm": [
+            20.5,
+            20.49999,
+            1.5,
+            1.5
+          ],
+          "through_sample": true
+        },
+        {
+          "index": 12,
+          "axial_clear": 5,
+          "wall_hits": 12,
+          "mid_wall_distances_mm": [
+            20.5,
+            20.49999,
+            1.5,
+            1.5
+          ],
+          "through_sample": true
+        }
+      ],
+      "through_samples": 12,
+      "wall_rays": 12,
+      "axial_rays": 5,
+      "file": "macro01.png",
+      "idat_sha256": "6963cb3117bd112044e07df5ef3c5ee96cdbbbf830e2e99352fadf2c12074770",
+      "width_mm": 99.68551348773799,
+      "camera_mm": [
+        299.98016357421875,
+        -65.45342254638672,
+        464.0277099609375
+      ],
+      "target_mm": [
+        260.7081298828125,
+        0.0,
+        359.3022155761719
+      ]
+    }
+  ],
+  "travel_sweeps": {
+    "default": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -115.0,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.0,
+            13.75,
+            10.0,
+            -12.5,
+            -25.00001,
+            -25.0
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -13.75,
+            -10.0,
+            12.5,
+            25.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            20.0,
+            3.75,
+            0.0,
+            -22.5,
+            -24.99999,
+            -24.99999
+          ],
+          "CableArcBase0/Y": [
+            8.75,
+            3.4375,
+            2.5,
+            -3.125,
+            -6.25,
+            -6.25
+          ],
+          "CableArcBase1/Y": [
+            17.49999,
+            6.875,
+            5.0,
+            -6.25,
+            -12.5,
+            -12.49999
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            10.3125,
+            7.5,
+            -9.375,
+            -18.75001,
+            -18.75001
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.065403,
+              0.0,
+              -0.997859
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.382683,
+              0.0,
+              -0.92388
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          86.5,
+          105.0,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.00001,
+            35.0,
+            28.5,
+            10.0,
+            9.25,
+            -10.0
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.0,
+            -28.50001,
+            -10.0,
+            -9.25,
+            10.0
+          ],
+          "HeadFrame/Y": [
+            20.0,
+            20.0,
+            18.5,
+            0.0,
+            -0.75,
+            -19.99999
+          ],
+          "CableArcBase0/Y": [
+            8.75,
+            8.75001,
+            7.125,
+            2.5,
+            2.3125,
+            -2.5
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.5,
+            14.25,
+            5.0,
+            4.625,
+            -5.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            21.375,
+            7.5,
+            6.9375,
+            -7.5
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.317305,
+              0.0,
+              -0.948324
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.01309,
+              0.0,
+              -0.999914
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939693
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          10.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            20.0,
+            19.99999,
+            10.0,
+            0.0,
+            -17.5,
+            -24.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.173648,
+              0.0,
+              -0.984808
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.300706,
+              0.0,
+              -0.953717
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      }
+    },
+    "extended": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -48.0,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            34.99999,
+            35.0,
+            35.00001,
+            18.25,
+            0.0,
+            -8.0
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.0,
+            -35.0,
+            -18.25,
+            0.0,
+            8.0
+          ],
+          "HeadFrame/Y": [
+            20.0,
+            20.0,
+            20.0,
+            18.25,
+            0.0,
+            -8.0
+          ],
+          "CableArcBase0/Y": [
+            8.75001,
+            8.75,
+            8.75,
+            4.5625,
+            0.0,
+            -2.0
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.5,
+            17.5,
+            9.125,
+            0.0,
+            -4.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            26.25,
+            13.6875,
+            0.0,
+            -6.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.313164,
+              0.0,
+              -0.949699
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.139173,
+              0.0,
+              -0.990268
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            0.0,
+            -19.25,
+            -24.99999,
+            -24.99999,
+            -24.99999
+          ],
+          "Wrist/Y": [
+            0.0,
+            19.25,
+            25.0,
+            25.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            0.0,
+            -19.25,
+            -25.0,
+            -25.0,
+            -25.0
+          ],
+          "CableArcBase0/Y": [
+            0.0,
+            -4.8125,
+            -6.25001,
+            -6.25,
+            -6.25
+          ],
+          "CableArcBase1/Y": [
+            0.0,
+            -9.625,
+            -12.49999,
+            -12.50001,
+            -12.5
+          ],
+          "CableArcBase2/Y": [
+            0.0,
+            -14.4375,
+            -18.75,
+            -18.74999,
+            -18.75
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.329691,
+              0.0,
+              -0.944089
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            20.0,
+            19.99999,
+            0.0,
+            -25.00001,
+            -25.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      }
+    },
+    "folded": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.0,
+            8.75,
+            -17.5,
+            -25.00001,
+            -25.0
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -8.75,
+            17.5,
+            25.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            0.0,
+            -25.0,
+            -25.0,
+            -25.0,
+            -25.0
+          ],
+          "CableArcBase0/Y": [
+            8.75,
+            2.1875,
+            -4.375,
+            -6.25001,
+            -6.25
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            4.375,
+            -8.75,
+            -12.49999,
+            -12.5
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            6.5625,
+            -13.125,
+            -18.75,
+            -18.75
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          86.5,
+          105.75,
+          110.0,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            34.99999,
+            34.99999,
+            35.0,
+            35.0,
+            35.0,
+            19.99999
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.00001,
+            -34.99999,
+            -35.0,
+            -35.0,
+            -19.99999
+          ],
+          "HeadFrame/Y": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -15.0
+          ],
+          "CableArcBase0/Y": [
+            8.75001,
+            8.75,
+            8.75,
+            8.75,
+            8.75,
+            5.0
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.49999,
+            17.49999,
+            17.5,
+            17.5,
+            10.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            26.25,
+            26.25,
+            26.25,
+            15.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.258819,
+              0.0,
+              -0.965926
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          27.5,
+          35.0,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            19.99999,
+            20.0,
+            20.0,
+            7.5,
+            0.0,
+            -19.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.130526,
+              0.0,
+              -0.991445
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939693
+            ]
+          ]
+        }
+      }
+    },
+    "follow": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -60.0,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.0,
+            35.0,
+            22.5,
+            -3.75,
+            -10.0,
+            -25.0
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.00001,
+            -22.5,
+            3.75,
+            10.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            20.0,
+            20.0,
+            20.0,
+            -3.75,
+            -10.0,
+            -25.0
+          ],
+          "CableArcBase0/Y": [
+            8.74999,
+            8.75,
+            5.625,
+            -0.9375,
+            -2.5,
+            -6.25001
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.5,
+            11.25,
+            -1.875,
+            -5.0,
+            -12.50001
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            16.875,
+            -2.8125,
+            -7.5,
+            -18.75
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              0.065403,
+              0.0,
+              -0.997859
+            ],
+            [
+              0.173648,
+              0.0,
+              -0.984808
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          70.0,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            12.0,
+            -7.25,
+            -10.0,
+            -25.0,
+            -25.0,
+            -25.0
+          ],
+          "Wrist/Y": [
+            -12.0,
+            7.25,
+            10.0,
+            25.0,
+            25.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            12.0,
+            -7.25,
+            -10.0,
+            -25.0,
+            -25.0,
+            -25.0
+          ],
+          "CableArcBase0/Y": [
+            3.0,
+            -1.8125,
+            -2.5,
+            -6.25001,
+            -6.25,
+            -6.25
+          ],
+          "CableArcBase1/Y": [
+            6.0,
+            -3.625,
+            -5.0,
+            -12.49999,
+            -12.5,
+            -12.49999
+          ],
+          "CableArcBase2/Y": [
+            9.0,
+            -5.4375,
+            -7.5,
+            -18.75,
+            -18.75,
+            -18.75001
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.207912,
+              0.0,
+              -0.978148
+            ],
+            [
+              0.126199,
+              0.0,
+              -0.992005
+            ],
+            [
+              0.173648,
+              0.0,
+              -0.984808
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            20.0,
+            17.5,
+            -10.0,
+            -25.0,
+            -25.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.300706,
+              0.0,
+              -0.953717
+            ],
+            [
+              0.173648,
+              0.0,
+              -0.984808
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      }
+    },
+    "highW0": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.0,
+            33.75001,
+            7.5,
+            -18.75,
+            -24.99999
+          ],
+          "Wrist/Y": [
+            -34.99999,
+            -33.75001,
+            -7.5,
+            18.75,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            20.0,
+            20.0,
+            7.5,
+            -18.75,
+            -25.0
+          ],
+          "CableArcBase0/Y": [
+            8.75,
+            8.4375,
+            1.875,
+            -4.6875,
+            -6.25
+          ],
+          "CableArcBase1/Y": [
+            17.49999,
+            16.875,
+            3.75,
+            -9.375,
+            -12.5
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            25.3125,
+            5.625,
+            -14.0625,
+            -18.74999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.130526,
+              0.0,
+              -0.991445
+            ],
+            [
+              0.321439,
+              0.0,
+              -0.94693
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          85.0,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            -8.0,
+            -24.99999,
+            -24.99999,
+            -24.99999,
+            -24.99999,
+            -25.00001
+          ],
+          "Wrist/Y": [
+            8.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            -8.0,
+            -25.0,
+            -25.0,
+            -25.0,
+            -25.0,
+            -25.0
+          ],
+          "CableArcBase0/Y": [
+            -2.0,
+            -6.25001,
+            -6.25,
+            -6.25,
+            -6.25,
+            -6.24999
+          ],
+          "CableArcBase1/Y": [
+            -4.0,
+            -12.5,
+            -12.5,
+            -12.50001,
+            -12.5,
+            -12.50001
+          ],
+          "CableArcBase2/Y": [
+            -6.0,
+            -18.75,
+            -18.74999,
+            -18.74999,
+            -18.75,
+            -18.75
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              0.139173,
+              0.0,
+              -0.990268
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            20.0,
+            2.5,
+            -25.0,
+            -25.0,
+            -24.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939692
+            ],
+            [
+              -0.04362,
+              0.0,
+              -0.999048
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      }
+    },
+    "highW10": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.0,
+            33.75001,
+            7.5,
+            -18.75,
+            -24.99999
+          ],
+          "Wrist/Y": [
+            -34.99999,
+            -33.75001,
+            -7.5,
+            18.75,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            20.0,
+            19.99999,
+            17.5,
+            -8.75,
+            -15.0
+          ],
+          "CableArcBase0/Y": [
+            8.75,
+            8.4375,
+            1.875,
+            -4.6875,
+            -6.25
+          ],
+          "CableArcBase1/Y": [
+            17.49999,
+            16.875,
+            3.75,
+            -9.375,
+            -12.5
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            25.3125,
+            5.625,
+            -14.0625,
+            -18.74999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.300706,
+              0.0,
+              -0.953717
+            ],
+            [
+              0.152123,
+              0.0,
+              -0.988362
+            ],
+            [
+              0.258819,
+              0.0,
+              -0.965926
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          85.0,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            -8.0,
+            -24.99999,
+            -24.99999,
+            -24.99999,
+            -24.99999,
+            -25.00001
+          ],
+          "Wrist/Y": [
+            8.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            2.0,
+            -15.0,
+            -15.0,
+            -15.0,
+            -15.0,
+            -15.0
+          ],
+          "CableArcBase0/Y": [
+            -2.0,
+            -6.25001,
+            -6.25,
+            -6.25,
+            -6.25,
+            -6.24999
+          ],
+          "CableArcBase1/Y": [
+            -4.0,
+            -12.5,
+            -12.5,
+            -12.50001,
+            -12.5,
+            -12.50001
+          ],
+          "CableArcBase2/Y": [
+            -6.0,
+            -18.75,
+            -18.74999,
+            -18.74999,
+            -18.75,
+            -18.75
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.034899,
+              0.0,
+              -0.999391
+            ],
+            [
+              0.258819,
+              0.0,
+              -0.965926
+            ],
+            [
+              0.258819,
+              0.0,
+              -0.965926
+            ],
+            [
+              0.258819,
+              0.0,
+              -0.965926
+            ],
+            [
+              0.258819,
+              0.0,
+              -0.965926
+            ],
+            [
+              0.258819,
+              0.0,
+              -0.965926
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          -10.0,
+          0.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            20.0,
+            2.5,
+            -15.0,
+            -25.0,
+            -25.0,
+            -24.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939692
+            ],
+            [
+              -0.04362,
+              0.0,
+              -0.999048
+            ],
+            [
+              0.258819,
+              0.0,
+              -0.965926
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      }
+    },
+    "highW25": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.0,
+            33.75001,
+            7.5,
+            -18.75,
+            -24.99999
+          ],
+          "Wrist/Y": [
+            -34.99999,
+            -33.75001,
+            -7.5,
+            18.75,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            20.0,
+            20.0,
+            19.99999,
+            6.25,
+            0.0
+          ],
+          "CableArcBase0/Y": [
+            8.75,
+            8.4375,
+            1.875,
+            -4.6875,
+            -6.25
+          ],
+          "CableArcBase1/Y": [
+            17.49999,
+            16.875,
+            3.75,
+            -9.375,
+            -12.5
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            25.3125,
+            5.625,
+            -14.0625,
+            -18.74999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.108867,
+              0.0,
+              -0.994056
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          85.0,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            -8.0,
+            -24.99999,
+            -24.99999,
+            -24.99999,
+            -24.99999,
+            -25.00001
+          ],
+          "Wrist/Y": [
+            8.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            17.0,
+            -0.0,
+            0.0,
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "CableArcBase0/Y": [
+            -2.0,
+            -6.25001,
+            -6.25,
+            -6.25,
+            -6.25,
+            -6.24999
+          ],
+          "CableArcBase1/Y": [
+            -4.0,
+            -12.5,
+            -12.5,
+            -12.50001,
+            -12.5,
+            -12.50001
+          ],
+          "CableArcBase2/Y": [
+            -6.0,
+            -18.75,
+            -18.74999,
+            -18.74999,
+            -18.75,
+            -18.75
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.292372,
+              0.0,
+              -0.956305
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          -25.0,
+          0.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            20.0,
+            2.5,
+            0.0,
+            -25.0,
+            -25.0,
+            -24.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939692
+            ],
+            [
+              -0.04362,
+              0.0,
+              -0.999048
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      }
+    },
+    "highW45": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.0,
+            33.75001,
+            7.5,
+            -18.75,
+            -24.99999
+          ],
+          "Wrist/Y": [
+            -34.99999,
+            -33.75001,
+            -7.5,
+            18.75,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            20.0,
+            20.00001,
+            19.99999,
+            20.0,
+            19.99999
+          ],
+          "CableArcBase0/Y": [
+            8.75,
+            8.4375,
+            1.875,
+            -4.6875,
+            -6.25
+          ],
+          "CableArcBase1/Y": [
+            17.49999,
+            16.875,
+            3.75,
+            -9.375,
+            -12.5
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            25.3125,
+            5.625,
+            -14.0625,
+            -18.74999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          85.0,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            -8.0,
+            -24.99999,
+            -24.99999,
+            -24.99999,
+            -24.99999,
+            -25.00001
+          ],
+          "Wrist/Y": [
+            8.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            20.0,
+            19.99999,
+            19.99999,
+            20.0,
+            19.99999,
+            19.99999
+          ],
+          "CableArcBase0/Y": [
+            -2.0,
+            -6.25001,
+            -6.25,
+            -6.25,
+            -6.25,
+            -6.24999
+          ],
+          "CableArcBase1/Y": [
+            -4.0,
+            -12.5,
+            -12.5,
+            -12.50001,
+            -12.5,
+            -12.50001
+          ],
+          "CableArcBase2/Y": [
+            -6.0,
+            -18.75,
+            -18.74999,
+            -18.74999,
+            -18.75,
+            -18.75
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939692
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -45.0,
+          -27.5,
+          0.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            20.0,
+            19.99999,
+            2.5,
+            -25.0,
+            -25.0,
+            -24.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939692
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.04362,
+              0.0,
+              -0.999048
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      }
+    },
+    "highW55": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.0,
+            33.75001,
+            7.5,
+            -18.75,
+            -24.99999
+          ],
+          "Wrist/Y": [
+            -34.99999,
+            -33.75001,
+            -7.5,
+            18.75,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            19.99999,
+            19.99999,
+            20.0,
+            20.0,
+            20.0
+          ],
+          "CableArcBase0/Y": [
+            8.75,
+            8.4375,
+            1.875,
+            -4.6875,
+            -6.25
+          ],
+          "CableArcBase1/Y": [
+            17.49999,
+            16.875,
+            3.75,
+            -9.375,
+            -12.5
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            25.3125,
+            5.625,
+            -14.0625,
+            -18.74999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939692
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          85.0,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            -8.0,
+            -24.99999,
+            -24.99999,
+            -24.99999,
+            -24.99999,
+            -25.00001
+          ],
+          "Wrist/Y": [
+            8.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            20.00001,
+            19.99999,
+            20.0,
+            20.0,
+            19.99999,
+            20.0
+          ],
+          "CableArcBase0/Y": [
+            -2.0,
+            -6.25001,
+            -6.25,
+            -6.25,
+            -6.25,
+            -6.24999
+          ],
+          "CableArcBase1/Y": [
+            -4.0,
+            -12.5,
+            -12.5,
+            -12.50001,
+            -12.5,
+            -12.50001
+          ],
+          "CableArcBase2/Y": [
+            -6.0,
+            -18.75,
+            -18.74999,
+            -18.74999,
+            -18.75,
+            -18.75
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939692
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            20.0,
+            2.5,
+            -25.0,
+            -25.0,
+            -24.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939692
+            ],
+            [
+              -0.04362,
+              0.0,
+              -0.999048
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      }
+    },
+    "inside": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -115.0,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.0,
+            13.75,
+            10.0,
+            -12.5,
+            -25.00001,
+            -25.0
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -13.75,
+            -10.0,
+            12.5,
+            25.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            5.0,
+            -16.25,
+            -19.99999,
+            -25.0,
+            -25.0,
+            -25.00001
+          ],
+          "CableArcBase0/Y": [
+            8.75,
+            3.4375,
+            2.5,
+            -3.125,
+            -6.25,
+            -6.25
+          ],
+          "CableArcBase1/Y": [
+            17.49999,
+            6.875,
+            5.0,
+            -6.25,
+            -12.5,
+            -12.49999
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            10.3125,
+            7.5,
+            -9.375,
+            -18.75001,
+            -18.75001
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.087156,
+              0.0,
+              -0.996195
+            ],
+            [
+              0.279829,
+              0.0,
+              -0.96005
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          86.5,
+          105.0,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.00001,
+            35.0,
+            28.5,
+            10.0,
+            9.25,
+            -10.0
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.0,
+            -28.50001,
+            -10.0,
+            -9.25,
+            10.0
+          ],
+          "HeadFrame/Y": [
+            5.0,
+            5.0,
+            -1.5,
+            -19.99999,
+            -20.75,
+            -25.00001
+          ],
+          "CableArcBase0/Y": [
+            8.75,
+            8.75001,
+            7.125,
+            2.5,
+            2.3125,
+            -2.5
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.5,
+            14.25,
+            5.0,
+            4.625,
+            -5.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            21.375,
+            7.5,
+            6.9375,
+            -7.5
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.087156,
+              0.0,
+              -0.996195
+            ],
+            [
+              -0.087156,
+              0.0,
+              -0.996195
+            ],
+            [
+              0.026177,
+              0.0,
+              -0.999657
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              0.354291,
+              0.0,
+              -0.935135
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          27.5,
+          30.0,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            20.0,
+            19.99999,
+            10.0,
+            -17.5,
+            -19.99999,
+            -24.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.173648,
+              0.0,
+              -0.984808
+            ],
+            [
+              0.300706,
+              0.0,
+              -0.953717
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      }
+    },
+    "lowW15": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            34.99999,
+            35.0,
+            35.00001,
+            18.25,
+            -8.0
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.0,
+            -35.0,
+            -18.25,
+            8.0
+          ],
+          "HeadFrame/Y": [
+            19.99999,
+            19.99999,
+            19.99999,
+            3.25,
+            -23.0
+          ],
+          "CableArcBase0/Y": [
+            8.75001,
+            8.75,
+            8.75,
+            4.5625,
+            -2.0
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.5,
+            17.5,
+            9.125,
+            -4.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            26.25,
+            13.6875,
+            -6.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.056693,
+              0.0,
+              -0.998392
+            ],
+            [
+              0.390731,
+              0.0,
+              -0.920505
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            34.99999,
+            34.99999,
+            35.0,
+            35.0,
+            19.99999
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.00001,
+            -34.99999,
+            -35.0,
+            -19.99999
+          ],
+          "HeadFrame/Y": [
+            19.99999,
+            19.99999,
+            19.99999,
+            19.99999,
+            5.0
+          ],
+          "CableArcBase0/Y": [
+            8.75001,
+            8.75,
+            8.75,
+            8.75,
+            5.0
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.49999,
+            17.49999,
+            17.5,
+            10.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            26.25,
+            26.25,
+            15.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939692
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.087156,
+              0.0,
+              -0.996195
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          15.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            19.99999,
+            20.0,
+            20.0,
+            19.99999,
+            7.5,
+            -19.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.130526,
+              0.0,
+              -0.991445
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939692
+            ]
+          ]
+        }
+      }
+    },
+    "lowW25": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            34.99999,
+            35.0,
+            35.00001,
+            18.25,
+            -8.0
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.0,
+            -35.0,
+            -18.25,
+            8.0
+          ],
+          "HeadFrame/Y": [
+            10.0,
+            10.0,
+            10.0,
+            -6.75,
+            -25.0
+          ],
+          "CableArcBase0/Y": [
+            8.75001,
+            8.75,
+            8.75,
+            4.5625,
+            -2.0
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.5,
+            17.5,
+            9.125,
+            -4.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            26.25,
+            13.6875,
+            -6.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.173648,
+              0.0,
+              -0.984808
+            ],
+            [
+              -0.173648,
+              0.0,
+              -0.984808
+            ],
+            [
+              -0.173648,
+              0.0,
+              -0.984808
+            ],
+            [
+              0.117537,
+              0.0,
+              -0.993068
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            34.99999,
+            34.99999,
+            35.0,
+            35.0,
+            19.99999
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.00001,
+            -34.99999,
+            -35.0,
+            -19.99999
+          ],
+          "HeadFrame/Y": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            -5.0
+          ],
+          "CableArcBase0/Y": [
+            8.75001,
+            8.75,
+            8.75,
+            8.75,
+            5.0
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.49999,
+            17.49999,
+            17.5,
+            10.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            26.25,
+            26.25,
+            15.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.173648,
+              0.0,
+              -0.984808
+            ],
+            [
+              -0.173648,
+              0.0,
+              -0.984808
+            ],
+            [
+              -0.173648,
+              0.0,
+              -0.984808
+            ],
+            [
+              -0.173648,
+              0.0,
+              -0.984808
+            ],
+            [
+              0.087156,
+              0.0,
+              -0.996195
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          25.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            19.99999,
+            20.0,
+            20.0,
+            10.0,
+            7.5,
+            -19.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.173648,
+              0.0,
+              -0.984808
+            ],
+            [
+              -0.130526,
+              0.0,
+              -0.991445
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939692
+            ]
+          ]
+        }
+      }
+    },
+    "lowW35": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            34.99999,
+            35.0,
+            35.00001,
+            18.25,
+            -8.0
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.0,
+            -35.0,
+            -18.25,
+            8.0
+          ],
+          "HeadFrame/Y": [
+            0.0,
+            0.0,
+            0.0,
+            -16.75,
+            -24.99999
+          ],
+          "CableArcBase0/Y": [
+            8.75001,
+            8.75,
+            8.75,
+            4.5625,
+            -2.0
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.5,
+            17.5,
+            9.125,
+            -4.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            26.25,
+            13.6875,
+            -6.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.288196,
+              0.0,
+              -0.957571
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            34.99999,
+            34.99999,
+            35.0,
+            35.0,
+            19.99999
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.00001,
+            -34.99999,
+            -35.0,
+            -19.99999
+          ],
+          "HeadFrame/Y": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -15.0
+          ],
+          "CableArcBase0/Y": [
+            8.75001,
+            8.75,
+            8.75,
+            8.75,
+            5.0
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.49999,
+            17.49999,
+            17.5,
+            10.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            26.25,
+            26.25,
+            15.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.258819,
+              0.0,
+              -0.965926
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          27.5,
+          35.0,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            19.99999,
+            20.0,
+            20.0,
+            7.5,
+            0.0,
+            -19.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.130526,
+              0.0,
+              -0.991445
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939692
+            ]
+          ]
+        }
+      }
+    },
+    "lowW55": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            34.99999,
+            35.0,
+            35.00001,
+            18.25,
+            -8.0
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.0,
+            -35.0,
+            -18.25,
+            8.0
+          ],
+          "HeadFrame/Y": [
+            -19.99999,
+            -19.99999,
+            -19.99999,
+            -24.99999,
+            -25.0
+          ],
+          "CableArcBase0/Y": [
+            8.75001,
+            8.75,
+            8.75,
+            4.5625,
+            -2.0
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.5,
+            17.5,
+            9.125,
+            -4.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            26.25,
+            13.6875,
+            -6.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              0.34202,
+              0.0,
+              -0.939692
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            34.99999,
+            34.99999,
+            35.0,
+            35.0,
+            19.99999
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.00001,
+            -34.99999,
+            -35.0,
+            -19.99999
+          ],
+          "HeadFrame/Y": [
+            -19.99999,
+            -19.99999,
+            -19.99999,
+            -19.99999,
+            -24.99999
+          ],
+          "CableArcBase0/Y": [
+            8.75001,
+            8.75,
+            8.75,
+            8.75,
+            5.0
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.49999,
+            17.49999,
+            17.5,
+            10.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            26.25,
+            26.25,
+            15.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              0.34202,
+              0.0,
+              -0.939692
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            19.99999,
+            20.0,
+            20.0,
+            7.5,
+            -19.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.130526,
+              0.0,
+              -0.991445
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939692
+            ]
+          ]
+        }
+      }
+    },
+    "lowerStop": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            34.99999,
+            35.0,
+            35.00001,
+            18.25,
+            -8.0
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.0,
+            -35.0,
+            -18.25,
+            8.0
+          ],
+          "HeadFrame/Y": [
+            19.99999,
+            19.99999,
+            19.99999,
+            20.0,
+            20.00001
+          ],
+          "CableArcBase0/Y": [
+            8.75001,
+            8.75,
+            8.75,
+            4.5625,
+            -2.0
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.5,
+            17.5,
+            9.125,
+            -4.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            26.25,
+            13.6875,
+            -6.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            34.99999,
+            34.99999,
+            35.0,
+            35.0,
+            19.99999
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.00001,
+            -34.99999,
+            -35.0,
+            -19.99999
+          ],
+          "HeadFrame/Y": [
+            19.99999,
+            19.99999,
+            19.99999,
+            19.99999,
+            20.00001
+          ],
+          "CableArcBase0/Y": [
+            8.75001,
+            8.75,
+            8.75,
+            8.75,
+            5.0
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.49999,
+            17.49999,
+            17.5,
+            10.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            26.25,
+            26.25,
+            15.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            19.99999,
+            20.0,
+            20.0,
+            7.5,
+            -19.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.130526,
+              0.0,
+              -0.991445
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939692
+            ]
+          ]
+        }
+      }
+    },
+    "task": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -60.0,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.00001,
+            35.0,
+            32.5,
+            6.25,
+            0.0,
+            -19.99999
+          ],
+          "Wrist/Y": [
+            -34.99999,
+            -35.00001,
+            -32.5,
+            -6.25,
+            0.0,
+            19.99999
+          ],
+          "HeadFrame/Y": [
+            20.0,
+            20.0,
+            19.99999,
+            6.25,
+            0.0,
+            -19.99999
+          ],
+          "CableArcBase0/Y": [
+            8.75,
+            8.75,
+            8.125,
+            1.5625,
+            0.0,
+            -5.0
+          ],
+          "CableArcBase1/Y": [
+            17.49999,
+            17.5,
+            16.25,
+            3.125,
+            0.0,
+            -10.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            24.375,
+            4.6875,
+            0.0,
+            -15.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.108867,
+              0.0,
+              -0.994056
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.34202,
+              0.0,
+              -0.939693
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          60.0,
+          67.25,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            12.0,
+            0.0,
+            -7.25,
+            -25.0,
+            -25.0,
+            -25.0
+          ],
+          "Wrist/Y": [
+            -12.0,
+            0.0,
+            7.25,
+            25.0,
+            25.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            12.0,
+            0.0,
+            -7.25,
+            -25.0,
+            -25.0,
+            -25.0
+          ],
+          "CableArcBase0/Y": [
+            3.0,
+            0.0,
+            -1.8125,
+            -6.25001,
+            -6.25,
+            -6.25
+          ],
+          "CableArcBase1/Y": [
+            6.0,
+            0.0,
+            -3.625,
+            -12.49999,
+            -12.5,
+            -12.49999
+          ],
+          "CableArcBase2/Y": [
+            9.0,
+            0.0,
+            -5.4375,
+            -18.75,
+            -18.75,
+            -18.75001
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.207912,
+              0.0,
+              -0.978148
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.126199,
+              0.0,
+              -0.992005
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            20.0,
+            19.99999,
+            0.0,
+            -25.00001,
+            -25.0
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      }
+    },
+    "turned": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -115.0,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.0,
+            13.75,
+            10.0,
+            -12.5,
+            -25.00001,
+            -25.00001
+          ],
+          "Wrist/Y": [
+            -34.99999,
+            -13.75,
+            -10.0,
+            12.5,
+            25.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            20.0,
+            3.75,
+            -0.0,
+            -22.5,
+            -24.99999,
+            -24.99999
+          ],
+          "CableArcBase0/Y": [
+            8.74999,
+            3.4375,
+            2.5,
+            -3.125,
+            -6.25,
+            -6.25
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            6.875,
+            5.0,
+            -6.25,
+            -12.50001,
+            -12.49999
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            10.3125,
+            7.5,
+            -9.375,
+            -18.75001,
+            -18.74999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.296198,
+              -0.17101,
+              -0.939693
+            ],
+            [
+              -0.056641,
+              -0.032702,
+              -0.997859
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.331414,
+              0.191342,
+              -0.92388
+            ],
+            [
+              0.365998,
+              0.211309,
+              -0.906308
+            ],
+            [
+              0.365998,
+              0.211309,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          86.5,
+          105.0,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.00001,
+            35.0,
+            28.5,
+            10.0,
+            9.25,
+            -10.0
+          ],
+          "Wrist/Y": [
+            -35.0,
+            -35.00001,
+            -28.50001,
+            -10.0,
+            -9.25,
+            10.0
+          ],
+          "HeadFrame/Y": [
+            20.0,
+            20.0,
+            18.5,
+            -0.0,
+            -0.75,
+            -19.99999
+          ],
+          "CableArcBase0/Y": [
+            8.75,
+            8.75,
+            7.125,
+            2.5,
+            2.3125,
+            -2.5
+          ],
+          "CableArcBase1/Y": [
+            17.5,
+            17.5,
+            14.25,
+            5.0,
+            4.625,
+            -5.0
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            26.25,
+            21.375,
+            7.5,
+            6.9375,
+            -7.5
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.296198,
+              -0.17101,
+              -0.939693
+            ],
+            [
+              -0.296198,
+              -0.17101,
+              -0.939693
+            ],
+            [
+              -0.274794,
+              -0.158652,
+              -0.948324
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.011336,
+              0.006545,
+              -0.999914
+            ],
+            [
+              0.296198,
+              0.17101,
+              -0.939693
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          10.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            20.0,
+            20.0,
+            10.0,
+            -0.0,
+            -17.49999,
+            -25.00001
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.296198,
+              -0.17101,
+              -0.939693
+            ],
+            [
+              -0.296198,
+              -0.17101,
+              -0.939693
+            ],
+            [
+              -0.150384,
+              -0.086824,
+              -0.984808
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              0.260419,
+              0.150353,
+              -0.953717
+            ],
+            [
+              0.365998,
+              0.211309,
+              -0.906308
+            ]
+          ]
+        }
+      }
+    },
+    "upperStop": {
+      "Elbow": {
+        "input": [
+          -145.0,
+          -118.75,
+          -92.5,
+          -66.25,
+          -40.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            35.0,
+            33.75001,
+            7.5,
+            -18.75,
+            -24.99999
+          ],
+          "Wrist/Y": [
+            -34.99999,
+            -33.75001,
+            -7.5,
+            18.75,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            20.0,
+            19.99999,
+            -2.5,
+            -24.99999,
+            -24.99999
+          ],
+          "CableArcBase0/Y": [
+            8.75,
+            8.4375,
+            1.875,
+            -4.6875,
+            -6.25
+          ],
+          "CableArcBase1/Y": [
+            17.49999,
+            16.875,
+            3.75,
+            -9.375,
+            -12.5
+          ],
+          "CableArcBase2/Y": [
+            26.25,
+            25.3125,
+            5.625,
+            -14.0625,
+            -18.74999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              -0.34202,
+              0.0,
+              -0.939693
+            ],
+            [
+              0.043619,
+              0.0,
+              -0.999048
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Shoulder": {
+        "input": [
+          48.0,
+          67.25,
+          85.0,
+          86.5,
+          105.75,
+          125.0
+        ],
+        "local_twist_deg": {
+          "ElbowPivot/Y": [
+            -8.0,
+            -24.99999,
+            -24.99999,
+            -24.99999,
+            -24.99999,
+            -25.00001
+          ],
+          "Wrist/Y": [
+            8.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0,
+            25.0
+          ],
+          "HeadFrame/Y": [
+            -18.0,
+            -24.99999,
+            -24.99999,
+            -25.0,
+            -24.99999,
+            -24.99999
+          ],
+          "CableArcBase0/Y": [
+            -2.0,
+            -6.25001,
+            -6.25,
+            -6.25,
+            -6.25,
+            -6.24999
+          ],
+          "CableArcBase1/Y": [
+            -4.0,
+            -12.5,
+            -12.5,
+            -12.50001,
+            -12.5,
+            -12.50001
+          ],
+          "CableArcBase2/Y": [
+            -6.0,
+            -18.75,
+            -18.74999,
+            -18.74999,
+            -18.75,
+            -18.75
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              0.309017,
+              0.0,
+              -0.951057
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      },
+      "Wrist": {
+        "input": [
+          -55.0,
+          -27.5,
+          0.0,
+          10.0,
+          27.5,
+          55.0
+        ],
+        "local_twist_deg": {
+          "HeadFrame/Y": [
+            20.0,
+            2.5,
+            -25.0,
+            -24.99999,
+            -25.0,
+            -24.99999
+          ]
+        },
+        "down_face_world_normals": {
+          "Diffuser": [
+            [
+              -0.34202,
+              0.0,
+              -0.939692
+            ],
+            [
+              -0.04362,
+              0.0,
+              -0.999048
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ],
+            [
+              0.422618,
+              0.0,
+              -0.906308
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

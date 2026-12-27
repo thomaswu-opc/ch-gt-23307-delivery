@@ -1,0 +1,418 @@
+{
+  "env": {
+    "version": "5.0.0",
+    "build": "a37564c4df7a",
+    "offline": true,
+    "autoexec": false,
+    "device": "CPU"
+  },
+  "pose": "task",
+  "edited_sha256": "5821c9a8b1143e5ece6235d4e3e639eccf799b9c52ac02edb7f9e032cac752e8",
+  "reopened": true,
+  "default_restored": true,
+  "perturbations": [
+    {
+      "object": "Wrist",
+      "channel": "location",
+      "axis": "X",
+      "unit": "mm",
+      "before": 240.00001,
+      "changed": 235.00001,
+      "failures": [
+        {
+          "a": "ElbowPin",
+          "b": "WristPin",
+          "expected": 240,
+          "metric": "distance",
+          "op": "test",
+          "pose": "*",
+          "tolerance": 1,
+          "actual": 234.9999995,
+          "error": 5.0000005,
+          "passed": false
+        },
+        {
+          "a": "WristPin",
+          "b": "WristLeafBush0",
+          "expected": 9,
+          "metric": "distance",
+          "op": "test",
+          "pose": "*",
+          "tolerance": 0.1,
+          "actual": 10.2956284,
+          "error": 1.2956284,
+          "passed": false
+        },
+        {
+          "a": "WristPin",
+          "b": "WristLeafBush1",
+          "expected": 9,
+          "metric": "distance",
+          "op": "test",
+          "pose": "*",
+          "tolerance": 0.1,
+          "actual": 10.2956284,
+          "error": 1.2956284,
+          "passed": false
+        },
+        {
+          "a": "ElbowPin",
+          "b": "WristPin",
+          "expected": 240.0,
+          "metric": "dx",
+          "op": "test",
+          "pose": "task",
+          "tolerance": 1,
+          "actual": 234.9999994,
+          "error": 5.0000006,
+          "passed": false
+        },
+        {
+          "a": "ShoulderPin",
+          "b": "WristPin",
+          "expected": 390.0,
+          "metric": "dx",
+          "op": "test",
+          "pose": "task",
+          "tolerance": 1,
+          "actual": 384.9999905,
+          "error": 5.0000095,
+          "passed": false
+        },
+        {
+          "a": "ShoulderPin",
+          "b": "WristPin",
+          "expected": 390,
+          "metric": "dx",
+          "op": "test",
+          "pose": "task",
+          "tolerance": 1,
+          "actual": 384.9999905,
+          "error": 5.0000095,
+          "passed": false
+        }
+      ],
+      "detected": true
+    },
+    {
+      "object": "TaskArea",
+      "channel": "rotation_euler",
+      "axis": "Y",
+      "unit": "deg",
+      "before": 0.0,
+      "changed": 5.0,
+      "failures": [
+        {
+          "a": "TaskArea",
+          "b": "Diffuser",
+          "expected": 0,
+          "metric": "parallel",
+          "op": "test",
+          "pose": "*",
+          "tolerance": 1,
+          "actual": 4.9999853,
+          "error": 4.9999853,
+          "passed": false
+        },
+        {
+          "a": "TaskArea",
+          "b": "",
+          "expected": 0,
+          "metric": "axis_down",
+          "op": "test",
+          "pose": "task",
+          "tolerance": 1,
+          "actual": 4.9999853,
+          "error": 4.9999853,
+          "passed": false
+        },
+        {
+          "a": "TaskArea",
+          "b": "",
+          "expected": 0,
+          "metric": "axis_down",
+          "op": "test",
+          "pose": "task",
+          "tolerance": 1,
+          "actual": 4.9999853,
+          "error": 4.9999853,
+          "passed": false
+        }
+      ],
+      "detected": true
+    }
+  ],
+  "matching_audit": {
+    "material_slots": {
+      "checked": 287,
+      "exceptions": []
+    },
+    "constraints": {
+      "checked": 13,
+      "exceptions": []
+    },
+    "driver_targets": {
+      "checked": 20,
+      "exceptions": []
+    }
+  },
+  "negative": {
+    "object": "Wrist",
+    "parent": "ElbowPivot",
+    "failed": [
+      {
+        "a": "ElbowPin",
+        "b": "WristPin",
+        "expected": 240,
+        "metric": "distance",
+        "op": "test",
+        "pose": "*",
+        "tolerance": 1,
+        "actual": 370.892902,
+        "error": 130.892902,
+        "passed": false
+      },
+      {
+        "a": "WristPin",
+        "b": "WristLeafBush0",
+        "expected": 9,
+        "metric": "distance",
+        "op": "test",
+        "pose": "*",
+        "tolerance": 0.1,
+        "actual": 389.9263203,
+        "error": 380.9263203,
+        "passed": false
+      },
+      {
+        "a": "WristPin",
+        "b": "WristLeafBush1",
+        "expected": 9,
+        "metric": "distance",
+        "op": "test",
+        "pose": "*",
+        "tolerance": 0.1,
+        "actual": 389.9263203,
+        "error": 380.9263203,
+        "passed": false
+      },
+      {
+        "a": "ElbowPin",
+        "b": "WristPin",
+        "expected": 240.0,
+        "metric": "dx",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 1,
+        "actual": 90.0000185,
+        "error": 149.9999815,
+        "passed": false
+      },
+      {
+        "a": "ElbowPin",
+        "b": "WristPin",
+        "expected": 0.0,
+        "metric": "dz",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 1,
+        "actual": -359.8076403,
+        "error": 359.8076403,
+        "passed": false
+      },
+      {
+        "a": "ShoulderPin",
+        "b": "WristPin",
+        "expected": 390.0,
+        "metric": "dx",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 1,
+        "actual": 240.0000095,
+        "error": 149.9999905,
+        "passed": false
+      },
+      {
+        "a": "ShoulderPin",
+        "b": "WristPin",
+        "expected": 259.8076211353316,
+        "metric": "dz",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 1,
+        "actual": -100.0000015,
+        "error": 359.8076226,
+        "passed": false
+      },
+      {
+        "a": "RolledRim",
+        "b": "",
+        "expected": 311.8076211353316,
+        "metric": "min_z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.5,
+        "actual": -48.0000041,
+        "error": 359.8076253,
+        "passed": false
+      },
+      {
+        "a": "VentCrown",
+        "b": "",
+        "expected": 370.2076211353316,
+        "metric": "min_z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.05,
+        "actual": 10.400001,
+        "error": 359.8076202,
+        "passed": false
+      },
+      {
+        "a": "VentCrown",
+        "b": "",
+        "expected": 371.8076211353316,
+        "metric": "max_z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.05,
+        "actual": 12.0000001,
+        "error": 359.807621,
+        "passed": false
+      },
+      {
+        "a": "CoolingFin",
+        "b": "",
+        "expected": 369.5076211353316,
+        "metric": "max_z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.05,
+        "actual": 9.7000003,
+        "error": 359.8076208,
+        "passed": false
+      },
+      {
+        "a": "CoolingFin",
+        "b": "",
+        "expected": 366.4076211353316,
+        "metric": "min_z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.05,
+        "actual": 6.6,
+        "error": 359.8076212,
+        "passed": false
+      },
+      {
+        "a": "VentSlot",
+        "b": "",
+        "expected": 368.5076211353316,
+        "metric": "min_z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.05,
+        "actual": 8.7000001,
+        "error": 359.807621,
+        "passed": false
+      },
+      {
+        "a": "VentSlot",
+        "b": "",
+        "expected": 373.5076211353316,
+        "metric": "max_z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.05,
+        "actual": 13.7000009,
+        "error": 359.8076202,
+        "passed": false
+      },
+      {
+        "a": "CrownSeat",
+        "b": "",
+        "expected": 368.0076211353316,
+        "metric": "min_z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.05,
+        "actual": 8.2,
+        "error": 359.8076211,
+        "passed": false
+      },
+      {
+        "a": "CrownSeat",
+        "b": "",
+        "expected": 370.2076211353316,
+        "metric": "max_z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.05,
+        "actual": 10.4,
+        "error": 359.8076211,
+        "passed": false
+      },
+      {
+        "a": "VentBaffle",
+        "b": "",
+        "expected": 364.6076211353316,
+        "metric": "min_z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.05,
+        "actual": 4.8000002,
+        "error": 359.8076209,
+        "passed": false
+      },
+      {
+        "a": "VentBaffle",
+        "b": "",
+        "expected": 366.4076211353316,
+        "metric": "max_z",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 0.05,
+        "actual": 6.6,
+        "error": 359.8076212,
+        "passed": false
+      },
+      {
+        "a": "ShoulderPin",
+        "b": "WristPin",
+        "expected": 390,
+        "metric": "dx",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 1,
+        "actual": 240.0000095,
+        "error": 149.9999905,
+        "passed": false
+      },
+      {
+        "a": "ShoulderPin",
+        "b": "WristPin",
+        "expected": 259.81,
+        "metric": "dz",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 1,
+        "actual": -100.0000015,
+        "error": 359.8100015,
+        "passed": false
+      },
+      {
+        "a": "ElbowPin",
+        "b": "WristPin",
+        "expected": 0,
+        "metric": "dz",
+        "op": "test",
+        "pose": "task",
+        "tolerance": 1,
+        "actual": -359.8076403,
+        "error": 359.8076403,
+        "passed": false
+      }
+    ],
+    "detected": true
+  }
+}
